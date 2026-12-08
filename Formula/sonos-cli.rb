@@ -1,20 +1,20 @@
 class SonosCli < Formula
   desc "CLI and TUI for controlling Sonos speakers"
   homepage "https://github.com/tatimblin/sonos-cli"
-  version "0.12.2"
+  version "0.13.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tatimblin/sonos-cli/releases/download/v0.12.2/sonos-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "81ca7d6bfb1983509e8d885ebbaf9c29fa0be5fa91fe38b2aeac44a6ff45b789"
+      url "https://github.com/tatimblin/sonos-cli/releases/download/v0.13.0/sonos-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "2c58e13be75fc0529f88270bcac5fb89b669010cd63f2a01ea895f0751909e99"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tatimblin/sonos-cli/releases/download/v0.12.2/sonos-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "6c6d7f587137a38956bdd26fe09e17d30b71c6890e8a33f0c692d834648387d3"
+      url "https://github.com/tatimblin/sonos-cli/releases/download/v0.13.0/sonos-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "ad4f32475cad6a813ff95d548054a6874bc986b0916f631a3d8010ff28c23942"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/tatimblin/sonos-cli/releases/download/v0.12.2/sonos-cli-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "810e2500e3577cbb7379085fd8fde196a5a0ef0eb92c9c4648844298a02334c0"
+    url "https://github.com/tatimblin/sonos-cli/releases/download/v0.13.0/sonos-cli-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "72595ad649ed6036a15ff6a5fb39b986b5970a5ee10dded2d9402a7fb9297733"
   end
   license "MIT"
 
